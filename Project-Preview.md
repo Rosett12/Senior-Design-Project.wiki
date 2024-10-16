@@ -1,4 +1,4 @@
-_## Welcome to my Senior-Design-Project wiki!_
+## Welcome to my Senior-Design-Project wiki!
 
 ---
 
